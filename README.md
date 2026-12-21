@@ -10,6 +10,11 @@ UK customers, public bodies and regulated buyers increasingly ask where their da
 2. **Denies Bedrock inference profiles.** Cross-Region inference profiles (`eu.`, `global.`, `us.` and others) can process prompts in any Region of their group, including Regions you have not enabled; there is no UK-only profile. With this on, Bedrock in eu-west-2 is used In-Region, by model ID, for the models that support it there. Global profiles are also caught by rule 1, because their Region-agnostic check has no Region.
 3. **Exempts** the role patterns in `exempt_principal_arns`, for a break-glass role.
 
+## Registries
+
+- Terraform Registry: [oreondev/uk-data-residency/aws](https://registry.terraform.io/modules/oreondev/uk-data-residency/aws)
+- OpenTofu Registry: [oreondev/uk-data-residency/aws](https://search.opentofu.org/module/oreondev/uk-data-residency/aws)
+
 ## Usage
 
 Run it with the organisation's management account (or a delegated policy administrator):
@@ -48,4 +53,4 @@ A policy is evidence of a technical control, not a legal opinion on UK GDPR. You
 
 ## Licence
 
-Apache 2.0.
+MIT. See [LICENSE](LICENSE).
